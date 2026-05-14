@@ -23,7 +23,7 @@ Admins can:
 - **Laravel** (PHP framework) for backend
 - **Plain HTML & CSS** (no Bootstrap/Tailwind)
 - **MySQL** database
-- **Mobile Money** payment integration
+- **Mobile Money** payment integration using paystack api
 
 ### Key Features
 - Phone number authentication (not email)
@@ -251,7 +251,7 @@ Password: admin123
 
 ### Development
 - Laravel project: Free (open source)
-- Development time: 4-6 weeks
+- Development 
 
 ### Hosting (Monthly)
 - VPS/Cloud hosting: $10-50/month
